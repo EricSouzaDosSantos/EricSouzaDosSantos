@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou Eric Souza</h1>
 
 <h3 align="center">
-  Backend Developer | Java Developer | AWS Certified Cloud Practitioner
+  Backend Developer | Java & Spring | AWS Certified Cloud Practitioner
 </h3>
 
 <p align="center">
@@ -17,37 +17,24 @@
 </div>
 
 <br/>
-<h3 align="left">Quem eu sou?</h3>
-<p align="left">
-Sou um desenvolvedor back-end apaixonado por lógica, organização e pelo que acontece nos bastidores de um sistema. Gosto de entender o porquê das coisas, pensar na arquitetura e construir soluções que sejam claras, previsíveis e fáceis de manter ao longo do tempo.
-</p>
 
-<p align="left">
-Comecei na tecnologia em 2023, explorando Python e computação em nuvem, até consolidar meu foco em Java e Spring. Desde então, venho participando de projetos reais, hackathons e aplicações completas, aprendendo na prática e evoluindo a cada desafio.
-</p>
+<h3 align="left">Um pouco sobre mim</h3>
 
-<p align="left">
-Minha trajetória na tecnologia começou cedo lá em 2023, movido pela curiosidade. Comecei explorando python e serviços em nuvem, e só depois aos poucos fui consolidando meu foco em <b>Java e Spring</b>, participando de projetos reais, hackathons e aplicações completas — do back-end ao deploy. Cada projeto foi uma oportunidade de errar, aprender e refinar meu pensamento como desenvolvedor.
-</p>
+<p align="left">   Sou desenvolvedor de software, com foco em <b>Back-end Java e Spring Boot</b>. Gosto de entender como as coisas funcionam por trás de uma aplicação, desde as regras de negócio e modelagem dos dados até a arquitetura, segurança e infraestrutura que fazem tudo funcionar. </p>
 
-<p align="left">
-Na SMH (Trabalho) Sou movido a desafios. Tenho facilidade para colaborar, explicar ideias técnicas e buscar soluções com responsabilidade e foco em qualidade. Além disso, geralmente atuo como o <b>quebra-gelo</b> da equipe; sou brincalhão e acredito que um ambiente leve e comunicativo gera os melhores resultados.
-</p>
+<p align="left">   Minha história com tecnologia começou em 2023, quando ainda estava no ensino médio. Comecei explorando Python e computação em nuvem, e foi nesse processo de experimentar diferentes tecnologias que encontrei no desenvolvimento back-end uma área com a qual realmente me identifiquei. Desde então, Java e o ecossistema Spring se tornaram meu principal foco de estudo e trabalho. </p>
 
-<p align="left">
-No dia a dia profissional, gosto de assumir responsabilidade, entender o impacto do que estou desenvolvendo e colaborar ativamente com o time. Tenho facilidade em explicar ideias técnicas, discutir soluções e adaptar minha abordagem quando necessário — sempre buscando equilibrar qualidade técnica com entrega.
-</p>
+<p align="left">   Atualmente, trabalho como desenvolvedor na <b>SMH Sistemas</b>, onde participo do desenvolvimento e evolução de sistemas utilizados no dia a dia da empresa. Tenho experiência com APIs REST, microsserviços, autenticação e autorização, integração entre serviços e bancos de dados, além de soluções envolvendo Azure, CloudFlare, Magalu Cloud e infraestrutura com Docker. </p>
 
-<p align="left">
-<b>No pessoal:</b> Gosto de Xadrez, jogos que permitem explorar mundos e resolver desafios em aventuras, filmes/documentários de investigação.
-</p>
+<p align="left">   Gosto especialmente de trabalhar em problemas que exigem mais do que simplesmente implementar uma funcionalidade. Entender o processo, conversar com as pessoas envolvidas, identificar gargalos e transformar necessidades reais em soluções funcionais faz parte do que me motiva como desenvolvedor. </p>
 
+<p align="left">   Também tenho bastante interesse em arquitetura de software, cloud computing, DevOps e segurança. Gosto de acompanhar o que acontece depois que o código é escrito: como a aplicação é construída, testada, implantada, monitorada e mantida. Acredito que conhecer esse ciclo como um todo ajuda a tomar decisões técnicas melhores. </p>
+
+<p align="left">   <b>Fora do código:</b> gosto de xadrez, jogos que exploram mundos e boas histórias, especialmente aventuras e investigação. Também sou bastante comunicativo e gosto de ambientes onde existe espaço para trocar ideias, aprender e, claro, dar algumas risadas. </p>
 
 <br/>
 
-<br/>
-
-<h3 align="left">Minha Stack</h3>
+<h3 align="left">Tecnologias e ferramentas do meu dia-a-dia</h3>
 
 | **Back-end & Core** | **Cloud & DevOps** | **Databases** | **Front-end** | **Tools** |
 |:---:|:---:|:---:|:---:|:---:|
@@ -55,32 +42,16 @@ No dia a dia profissional, gosto de assumir responsabilidade, entender o impacto
 
 <br/>
 
-<div align="center">
-  <br>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EricSouzaDosSantos&theme=tokyonight" alt="Profile Details" />
-</div>
+<h3 align="left">GitHub</h3>
 
-<div align="center">
-  <br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=EricSouzaDosSantos&theme=tokyonight&hide_border=true" alt="Streak" />
-</div>
+<div align="center">   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EricSouzaDosSantos&theme=tokyonight" alt="Profile Details" /> </div>
 
-<div align="center">
-  <br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EricSouzaDosSantos/EricSouzaDosSantos/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EricSouzaDosSantos/EricSouzaDosSantos/output/github-contribution-grid-snake.svg">
-    <img alt="github-snake" src="https://raw.githubusercontent.com/EricSouzaDosSantos/EricSouzaDosSantos/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
+<div align="center">   <br>   <img src="https://github-readme-streak-stats.herokuapp.com/?user=EricSouzaDosSantos&theme=tokyonight&hide_border=true" alt="Streak" /> </div>
+
+<div align="center">   <br>   <picture>     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EricSouzaDosSantos/EricSouzaDosSantos/output/github-contribution-grid-snake-dark.svg">     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EricSouzaDosSantos/EricSouzaDosSantos/output/github-contribution-grid-snake.svg">     <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/EricSouzaDosSantos/EricSouzaDosSantos/output/github-contribution-grid-snake.svg">   </picture> </div>
 
 <br/>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/dev-eric" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" alt="LinkedIn">
-  </a>
-  <a href="mailto:ericsouzadossantos28@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank" alt="Gmail">
-  </a>
-</div>
+<h3 align="center">Vamos nos conectar?</h3>
+
+<div align="center">   <a href="https://www.linkedin.com/in/dev-eric" target="_blank">     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">   </a>   <a href="mailto:ericsouzadossantos28@gmail.com">     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">   </a>   <a href="https://dev-eric.vercel.app/" target="_blank">     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">   </a> </div>
