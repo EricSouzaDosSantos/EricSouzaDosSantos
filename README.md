@@ -11,7 +11,7 @@
 </p>
 
 <div align="center">
-  <a href="https://www.credly.com/your-badge-url" target="_blank">
+  <a href="https://www.credly.com/badges/e5117a93-1c8c-4e9d-b90b-f20eb4a1786e" target="_blank">
     <img src="https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS Certified" />
   </a>
 </div>
